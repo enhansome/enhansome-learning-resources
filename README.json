@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-25T18:43:02Z",
-            "open_issues": 976,
+            "open_issues": 980,
             "owner": "angular",
             "repo": "angular",
-            "stars": 101532,
+            "stars": 101589,
             "topics": [
               "angular",
               "javascript",
@@ -161,7 +161,7 @@
             "open_issues": 44,
             "owner": "inancgumus",
             "repo": "learngo",
-            "stars": 20194,
+            "stars": 20195,
             "topics": [
               "best-practices",
               "course",
@@ -232,11 +232,11 @@
             "id": 3482588,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:10:11Z",
+            "last_commit": "2026-11-29T10:10:36Z",
             "open_issues": 13,
             "owner": "danielmiessler",
             "repo": "SecLists",
-            "stars": 75006,
+            "stars": 75024,
             "topics": []
           },
           "first_seen": "2026-08-28T14:32:24.355Z"
@@ -290,10 +290,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-07-26T02:43:08Z",
-            "open_issues": 444,
+            "open_issues": 445,
             "owner": "trekhleb",
             "repo": "javascript-algorithms",
-            "stars": 196766,
+            "stars": 196768,
             "topics": [
               "algorithm",
               "algorithms",
@@ -323,7 +323,7 @@
             "open_issues": 2,
             "owner": "getify",
             "repo": "You-Dont-Know-JS",
-            "stars": 184841,
+            "stars": 184847,
             "topics": [
               "async",
               "book",
@@ -358,7 +358,7 @@
             "open_issues": 0,
             "owner": "bevacqua",
             "repo": "es6",
-            "stars": 4266,
+            "stars": 4265,
             "topics": [
               "deep-dive",
               "es6",
@@ -385,7 +385,7 @@
             "id": 15062869,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:04:13Z",
+            "last_commit": "2026-11-29T06:00:14Z",
             "open_issues": 287,
             "owner": "jestjs",
             "repo": "jest",
@@ -420,7 +420,7 @@
             "open_issues": 15,
             "owner": "max-mapper",
             "repo": "art-of-node",
-            "stars": 9857,
+            "stars": 9855,
             "topics": []
           },
           "first_seen": "2026-08-28T14:32:24.355Z"
@@ -441,7 +441,7 @@
             "open_issues": 19,
             "owner": "microsoft",
             "repo": "nodejs-guidelines",
-            "stars": 2484,
+            "stars": 2485,
             "topics": []
           },
           "first_seen": "2026-08-28T14:32:24.355Z"
@@ -489,7 +489,7 @@
             "open_issues": 35,
             "owner": "adam-golab",
             "repo": "react-developer-roadmap",
-            "stars": 18883,
+            "stars": 18882,
             "topics": []
           },
           "first_seen": "2026-08-28T14:32:24.355Z"
@@ -606,11 +606,11 @@
             "id": 20929025,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:27:30Z",
-            "open_issues": 5318,
+            "last_commit": "2026-11-28T15:14:01Z",
+            "open_issues": 5323,
             "owner": "microsoft",
             "repo": "TypeScript",
-            "stars": 111927,
+            "stars": 111943,
             "topics": [
               "javascript",
               "language",
@@ -724,7 +724,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:46:09.289Z",
+    "last_updated": "2026-11-29T10:52:42.079Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥 Awesome list of resources on Web Development.",
@@ -736,7 +736,7 @@
       "open_issues": 36,
       "owner": "lauragift21",
       "repo": "awesome-learning-resources",
-      "stars": 5789,
+      "stars": 5790,
       "topics": [
         "ai",
         "awesome-list",
