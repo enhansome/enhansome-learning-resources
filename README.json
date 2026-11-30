@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-25T18:43:02Z",
-            "open_issues": 980,
+            "open_issues": 985,
             "owner": "angular",
             "repo": "angular",
-            "stars": 101589,
+            "stars": 101619,
             "topics": [
               "angular",
               "javascript",
@@ -161,7 +161,7 @@
             "open_issues": 44,
             "owner": "inancgumus",
             "repo": "learngo",
-            "stars": 20195,
+            "stars": 20197,
             "topics": [
               "best-practices",
               "course",
@@ -232,11 +232,11 @@
             "id": 3482588,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-29T10:10:36Z",
+            "last_commit": "2026-11-30T11:11:27Z",
             "open_issues": 13,
             "owner": "danielmiessler",
             "repo": "SecLists",
-            "stars": 75024,
+            "stars": 75051,
             "topics": []
           },
           "first_seen": "2026-08-28T14:32:24.355Z"
@@ -257,7 +257,7 @@
             "open_issues": 23,
             "owner": "onlurking",
             "repo": "awesome-infosec",
-            "stars": 5801,
+            "stars": 5804,
             "topics": [
               "awesome",
               "courses",
@@ -293,7 +293,7 @@
             "open_issues": 445,
             "owner": "trekhleb",
             "repo": "javascript-algorithms",
-            "stars": 196768,
+            "stars": 196772,
             "topics": [
               "algorithm",
               "algorithms",
@@ -323,7 +323,7 @@
             "open_issues": 2,
             "owner": "getify",
             "repo": "You-Dont-Know-JS",
-            "stars": 184847,
+            "stars": 184853,
             "topics": [
               "async",
               "book",
@@ -385,11 +385,11 @@
             "id": 15062869,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T06:00:14Z",
+            "last_commit": "2026-11-30T11:08:24Z",
             "open_issues": 287,
             "owner": "jestjs",
             "repo": "jest",
-            "stars": 45475,
+            "stars": 45479,
             "topics": [
               "easy",
               "expectation",
@@ -441,7 +441,7 @@
             "open_issues": 19,
             "owner": "microsoft",
             "repo": "nodejs-guidelines",
-            "stars": 2485,
+            "stars": 2484,
             "topics": []
           },
           "first_seen": "2026-08-28T14:32:24.355Z"
@@ -516,7 +516,7 @@
             "open_issues": 28,
             "owner": "Ada-Developers-Academy",
             "repo": "ada-build",
-            "stars": 769,
+            "stars": 770,
             "topics": [
               "ada-developers-academy",
               "cs-education",
@@ -606,11 +606,11 @@
             "id": 20929025,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T15:14:01Z",
-            "open_issues": 5323,
+            "last_commit": "2026-11-30T00:53:41Z",
+            "open_issues": 5328,
             "owner": "microsoft",
             "repo": "TypeScript",
-            "stars": 111943,
+            "stars": 111947,
             "topics": [
               "javascript",
               "language",
@@ -636,7 +636,7 @@
             "open_issues": 149,
             "owner": "basarat",
             "repo": "typescript-book",
-            "stars": 21573,
+            "stars": 21576,
             "topics": [
               "free",
               "open-source",
@@ -659,8 +659,8 @@
             "id": 66944590,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T02:24:48Z",
-            "open_issues": 76,
+            "last_commit": "2026-11-29T12:34:20Z",
+            "open_issues": 78,
             "owner": "kulshekhar",
             "repo": "ts-jest",
             "stars": 7069,
@@ -724,7 +724,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:52:42.079Z",
+    "last_updated": "2026-11-30T12:07:34.923Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥 Awesome list of resources on Web Development.",
